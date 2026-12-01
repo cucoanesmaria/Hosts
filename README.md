@@ -1,0 +1,2 @@
+# Hosts
+Exerciții git
